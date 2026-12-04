@@ -1,1 +1,32 @@
 # -timperkovets-sketch.github.io
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Меня зовут ФИО</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 40px 20px;
+      color: #333;
+    }
+    h1 { color: #2b6cb0; }
+    a { color: #2b6cb0; }
+  </style>
+</head>
+<body>
+  <h1>Привет! Я Тимофей Перковец.</h1>
+  <p>Это мой личный сайт. Здесь я рассказываю о себе и своих проектах.</p>
+  <h2>Чем я занимаюсь</h2>
+  <ul>
+    <li>Пишу коды</li>
+    <li>Готовлю </li>
+    <li>Хожу в коледж</li>
+  </ul>
+  <h2>Как меня найти</h2>
+  <p>ВКонтакте: <a href="https://"> </a></p>
+</body>
+</html>
